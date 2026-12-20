@@ -6,7 +6,7 @@
 
 ```
 VoyageAI.NET.sln
-├── src/VoyageAI.NET/                    → Class library (net8.0;net9.0;net10.0)
+├── src/VoyageAI.NET/                    → Class library (net8.0;net9.0;net10.0;net11.0)
 │   ├── Client/                          → VoyageClient partial class files
 │   │   ├── VoyageClient.cs              → Core (constructor, PostAsync)
 │   │   ├── VoyageClient.Batching.cs     → Shared ordered batching and cancellation

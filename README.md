@@ -8,7 +8,7 @@ Text embeddings, contextualized chunk embeddings, multimodal embeddings (text, i
 [![Downloads](https://img.shields.io/nuget/dt/VoyageAI.NET?style=flat-square&color=004880)](https://www.nuget.org/packages/VoyageAI.NET)
 [![Build](https://img.shields.io/github/actions/workflow/status/outmatic/VoyageAI.NET/ci.yml?style=flat-square)](https://github.com/outmatic/VoyageAI.NET/actions)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/outmatic/VoyageAI.NET/blob/main/LICENSE)
-![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010-512bd4?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010%20%7C%2011-512bd4?style=flat-square)
 
 ---
 
@@ -306,7 +306,7 @@ Configuration is validated when the client is resolved: `ApiKey` must be nonblan
 
 ## Supported Frameworks
 
-`net8.0` · `net9.0` · `net10.0`
+`net8.0` · `net9.0` · `net10.0` · `net11.0`
 
 ## Project Layout
 
@@ -329,6 +329,8 @@ dotnet run --project samples/VoyageAI.NET.Sample
 ```
 
 ## Build & Test
+
+Requires the .NET 11 SDK. Tests run on both .NET 10 and .NET 11; install both runtimes.
 
 ```bash
 dotnet build

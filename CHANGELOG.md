@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add .NET 11 as a library target and run tests on both .NET 10 and .NET 11
+
 ## 1.2.0
 
 - New model constants: `VoyageModels.VoyageCode4`, `VoyageModels.Rerank3`, and `VoyageModels.Rerank3Lite`; earlier constants remain available

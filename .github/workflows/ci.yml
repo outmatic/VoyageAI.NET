@@ -22,6 +22,7 @@ jobs:
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
 
       - name: Build
         run: dotnet build -c Release
@@ -46,6 +47,7 @@ jobs:
             8.0.x
             9.0.x
             10.0.x
+            11.0.x
 
       - name: Pack
         run: dotnet pack src/VoyageAI.NET/VoyageAI.NET.csproj -c Release -o ./artifacts
